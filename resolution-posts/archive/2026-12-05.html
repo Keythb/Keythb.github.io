@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Resolution posts</title>
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e6e2d8;--gold:#a8842c;--held:#9b2c2c}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--card:#1d1d1f;--ink:#ececec;--mute:#a0a0a5;--line:#333;--gold:#d4af37;--held:#e07070}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 24px}.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:8px;padding:16px;margin:0 0 24px}
+.card.held{border-top-color:var(--held)}h2{font-size:18px;margin:0 0 4px}.meta{color:var(--mute);font-size:13px;margin:0 0 12px}
+ul.tests{padding-left:18px;margin:0 0 12px;font-size:14px}h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:16px 0 8px}
+.box{position:relative;margin:0 0 10px}pre{white-space:pre-wrap;word-wrap:break-word;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px 12px 36px;margin:0;font:14px/1.45 ui-monospace,Menlo,monospace}
+button{position:absolute;right:8px;bottom:8px;border:1px solid var(--gold);background:var(--card);color:var(--ink);border-radius:4px;padding:3px 10px;font-size:13px;cursor:pointer}
+.n{position:absolute;left:12px;bottom:10px;color:var(--mute);font-size:12px}a{color:var(--gold)}details{font-size:13px;color:var(--mute);margin-top:8px}
+.fail{color:var(--held);font-size:14px}
+</style></head><body><main>
+<h1>Resolution posts — 2026-12-05</h1>
+<p class="sub">Drafts only. Every post was checked for links, side language, competitor tags, undefined acronyms and numbers outside the scoring record. Read each one before posting.</p>
+<section class="card"><h2>What Actually Drives Bitcoin: Correlation vs. Leading Indicators</h2><p class="meta">Published 2026-06-18 · 1 test(s) resolved</p><ul class="tests"><li><strong>BTC production-cost floor</strong> — tripped 2026-12-05: Monitor reading: BTC close 45,168 on 2026-12-04 vs modeled cost 41,280 = 1.09x (lowest of the last 4; 7d-mean hashrate) vs 1.14x (source: CoinMetrics PriceUSD + HashRate (1d))</li></ul><h3>X ·<a href="https://x.com/compose/post" target="_blank" rel="noopener">compose</a></h3><div class="box"><pre id="b1">$BTC
+A tripwire set in our note &quot;What Actually Drives Bitcoin: Correlation vs. Leading Indicators,&quot; published June 18, 2026, has tripped.
+
+The test: would bitcoin (BTC) close below about 1.14x our modeled production cost?
+
+It did. On December 4, 2026, BTC closed at 45,168 against a modeled cost of 41,280, a ratio of 1.09x.
+
+The production-cost floor the note was watching now has a dated reading below the line it set.
+#Bitcoin #BitcoinMining #Crypto</pre><span class="n">452 chars</span><button data-copy="b1">Copy</button></div><h3>LinkedIn · <a href="https://www.linkedin.com/feed/?shareActive=true" target="_blank" rel="noopener">compose</a></h3><div class="box"><pre id="b2">$BTC
+A tripwire set in our research note &quot;What Actually Drives Bitcoin: Correlation vs. Leading Indicators,&quot; published June 18, 2026, has tripped.
+
+The note set a test of how well bitcoin&#x27;s production-cost floor holds up after the halving, as new issuance falls. The condition was plain: a bitcoin (BTC) close below about 1.14x the production cost given by our energy model.
+
+On December 4, 2026, BTC closed at 45,168. Our modeled production cost was 41,280. That puts the ratio at 1.09x, below the 1.14x line the note set in advance.
+
+The test went against the floor at the level the note named.
+
+The production-cost floor the note was watching now has a dated reading below the line it set.
+#Bitcoin #BitcoinMining #Investing</pre><button data-copy="b2">Copy</button></div><details><summary>Scoring record the numbers were checked against</summary><pre>NOTE: What Actually Drives Bitcoin: Correlation vs. Leading Indicators
+PUBLISHED: 2026-06-18
+TICKERS IN THE NOTE: none
+
+TEST: BTC production-cost floor
+  what it tests: Production-floor robustness — watch whether the ~1.1x historical floor holds post-halving as issuance falls
+  condition: BTC closes below ~1.14x modeled production cost
+  data source: TON618 energy model vs BTC closes
+  due: not dated
+  if it never happens (silence branch): not stated
+  resolved on: 2026-12-05 (tripped)
+  result: Monitor reading: BTC close 45,168 on 2026-12-04 vs modeled cost 41,280 = 1.09x (lowest of the last 4; 7d-mean hashrate) vs 1.14x (source: CoinMetrics PriceUSD + HashRate (1d))
+</pre></details></section>
+</main><script>document.querySelectorAll('button[data-copy]').forEach(b=>b.onclick=()=>{
+const t=document.getElementById(b.dataset.copy).innerText;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)},()=>{
+const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'})});</script></body></html>
